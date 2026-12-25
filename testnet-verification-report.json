@@ -1,0 +1,61 @@
+{
+  "verifiedAt": "2026-12-25T17:42:11.987Z",
+  "network": "stellar:testnet",
+  "horizonUrl": "https://horizon-testnet.stellar.org",
+  "wallets": {
+    "merchant": {
+      "publicKey": "GDBPNLWDB75A4NUTHPOSL3KMLCXA6KMS6XMXHW6ZREOIKGX2SJTCZNVP",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/account/GDBPNLWDB75A4NUTHPOSL3KMLCXA6KMS6XMXHW6ZREOIKGX2SJTCZNVP",
+      "friendbotTxHash": "68e149c0429431d768175b93c7a7dc6523f7088439e5d18eed966053a6414708",
+      "finalBalanceXlm": "10000.5000000",
+      "netReceivedXlm": "0.5000000"
+    },
+    "agent": {
+      "publicKey": "GDS3SHIMV3EE7GHWWUELKHQT3SKGALHDUIVWDCRPKQII5XLJXG6DZHA6",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/account/GDS3SHIMV3EE7GHWWUELKHQT3SKGALHDUIVWDCRPKQII5XLJXG6DZHA6",
+      "friendbotTxHash": "5002e24d179addcc06a4255a69871bd1bf15c40170fd2beb3f8ec307e36d2eca",
+      "finalBalanceXlm": "9999.4999700"
+    }
+  },
+  "verifiedPayments": [
+    {
+      "endpoint": "/api/v1/verify-quote",
+      "method": "POST",
+      "amountXlm": "0.1000000",
+      "challengeId": "orb_cee7bae507c421e5",
+      "memo": "x402:orbcee7bae507c421e5",
+      "txHash": "7ff7a17abd198366603f23e1b7d0686eaa1e54917e4816f6b542223f4ebc8af6",
+      "ledger": 6439372,
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/7ff7a17abd198366603f23e1b7d0686eaa1e54917e4816f6b542223f4ebc8af6",
+      "latencyMs": 3399
+    },
+    {
+      "endpoint": "/api/v1/stellar-pulse",
+      "method": "GET",
+      "amountXlm": "0.1500000",
+      "challengeId": "orb_3aa276ddd9f78893",
+      "memo": "x402:orb3aa276ddd9f78893",
+      "txHash": "20fda5560551807e89bc7146d33289f9ebebd8cd3a973a5d06acc0377bd1515e",
+      "ledger": 6439373,
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/20fda5560551807e89bc7146d33289f9ebebd8cd3a973a5d06acc0377bd1515e",
+      "latencyMs": 6634
+    },
+    {
+      "endpoint": "/api/v1/audit-site",
+      "method": "POST",
+      "amountXlm": "0.2500000",
+      "challengeId": "orb_f4dadce1d1a42f56",
+      "memo": "x402:orbf4dadce1d1a42f56",
+      "txHash": "014a5e33969ab2e2a8c8c01a48eaade0e9efa1f49436176f92abc24328fcb88d",
+      "ledger": 6439374,
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/014a5e33969ab2e2a8c8c01a48eaade0e9efa1f49436176f92abc24328fcb88d",
+      "latencyMs": 4120
+    }
+  ],
+  "securityChecks": {
+    "endpointAllowlistBlocked": true,
+    "perCallCapBlocked": true,
+    "replayAttackRejectedWith409": true,
+    "onChainBalanceDeltaVerified": true
+  }
+}
