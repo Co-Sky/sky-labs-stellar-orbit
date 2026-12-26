@@ -6,6 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Network: Stellar Testnet](https://img.shields.io/badge/Stellar-Testnet%20Live-10b981)](https://horizon-testnet.stellar.org)
 [![SDK: @stellar/stellar-sdk v17](https://img.shields.io/badge/%40stellar%2Fstellar--sdk-17.5.0-6366f1)](https://github.com/stellar/js-stellar-sdk)
+[![Demo Video: YouTube 1080p](https://img.shields.io/badge/Demo%20Video-Watch%2060s%201080p-ef4444)](https://www.youtube.com/watch?v=Ls3nLkeVICU)
+[![DoraHacks BUIDL](https://img.shields.io/badge/DoraHacks-BUIDL%20%2356630-f97316)](https://dorahacks.io/build/56630)
 
 ---
 
