@@ -9,6 +9,12 @@
 [![Demo Video: YouTube 1080p](https://img.shields.io/badge/Demo%20Video-Watch%2060s%201080p-ef4444)](https://www.youtube.com/watch?v=Ls3nLkeVICU)
 [![DoraHacks BUIDL](https://img.shields.io/badge/DoraHacks-BUIDL%20%2356630-f97316)](https://dorahacks.io/build/56630)
 
+### Watch the 60-Second Live Testnet Demo (1080p)
+
+[![Watch OrbitPay x402 60s Live Stellar Testnet Demo](https://i.ytimg.com/vi/Ls3nLkeVICU/hqdefault.jpg)](https://www.youtube.com/watch?v=Ls3nLkeVICU)
+
+> **Live Demo Settlement Proof (Recorded in Video):** `0.15 XLM` settled live on Stellar Testnet Ledger `#6448684` — [`58ddeca2ca6eac…`](https://stellar.expert/explorer/testnet/tx/58ddeca2ca6eac65762c0fcb278d2ca6c52f1a9f91d5e3fda130b82d75c7e43d) · Full DoraHacks BUIDL: [`dorahacks.io/build/56630`](https://dorahacks.io/build/56630)
+
 ---
 
 ## Why OrbitPay x402?
